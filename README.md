@@ -1,12 +1,25 @@
-# OpenFPS
+<!-- header:start -->
+<h1 align="center">OpenFPS</h1>
 
-<!-- posters:start -->
 <p align="center">
-  <img src="docs/posters/windows.png" alt="OpenFPS – Windows" width="460">
+  <a href="https://redzikowski.com/portfolio/openfps"><img src="docs/readme/icon.png" alt="OpenFPS" width="128" height="128"></a>
 </p>
 
-<p align="center"><a href="https://redzikowski.com/portfolio/openfps">redzikowski.com/portfolio/openfps</a></p>
-<!-- posters:end -->
+<p align="center">
+  <strong>Lekka nakładka pokazująca FPS, czas klatki i obciążenie sprzętu – na jednym lub kilku ekranach, bez wstrzykiwania kodu do gier.</strong><br>
+  <em>Lekka nakładka pokazująca FPS, czas klatki i obciążenie sprzętu – na jednym lub kilku ekranach, bez wstrzykiwania kodu do gier.</em>
+</p>
+
+<p align="center">
+  <a href="https://redzikowski.com/portfolio/openfps"><img alt="download" src="https://img.shields.io/github/v/release/BlackSingularities/OpenFPS?label=download&color=fe7d37&filter=v*"></a>
+  <a href="https://buycoffee.to/adamredzikowski"><img alt="support buycoffee.to" src="https://img.shields.io/badge/support-buycoffee.to-ff5f5f"></a>
+  <img alt="Windows 10+" src="https://img.shields.io/badge/Windows-10%2B-0078D4">
+</p>
+
+<p align="center">
+  <img src="docs/readme/screenshot-1.webp" alt="Tryb szczegółowy: FPS, czas klatki, 1% i 0.1% low, wykres, CPU, GPU i pamięć" width="860">
+</p>
+<!-- header:end -->
 
 Lekka, w pełni konfigurowalna nakładka FPS i metryk systemowych dla Windows 10/11, napisana w Rust.
 
@@ -192,3 +205,13 @@ OpenFPS is a lightweight, highly customizable FPS and system metrics overlay for
 Download `OpenFPS-x.y.z.exe` from [redzikowski.com](https://redzikowski.com/portfolio/openfps) or build with `cargo build --release` (MSVC toolchain). Bug reports, suggestions and opt-in crash reports go to the author via redzikowski.com, and the app checks for updates once a day (SHA-256 verified, can be turned off). Default hotkeys: `Ctrl+Shift+F9` show/hide, `Ctrl+Shift+F10` mode, `Ctrl+Shift+F11` settings, `Ctrl+Shift+F12` move with mouse. Configuration lives in `%APPDATA%\OpenFPS\config.toml`.
 
 FPS capture needs an account that can trace system events (administrator or Performance Log Users). GPU temperature, clock, power and fan readings require an NVIDIA card. The overlay is not visible over exclusive fullscreen games.
+
+## Plakaty
+
+<!-- posters:start -->
+<p align="center">
+  <img src="docs/posters/windows.png" alt="OpenFPS – Windows" width="460">
+</p>
+
+<p align="center"><a href="https://redzikowski.com/portfolio/openfps">redzikowski.com/portfolio/openfps</a></p>
+<!-- posters:end -->

@@ -7,7 +7,7 @@
 
 <p align="center">
   <strong>Lekka nakładka pokazująca FPS, czas klatki i obciążenie sprzętu – na jednym lub kilku ekranach, bez wstrzykiwania kodu do gier.</strong><br>
-  <em>Lekka nakładka pokazująca FPS, czas klatki i obciążenie sprzętu – na jednym lub kilku ekranach, bez wstrzykiwania kodu do gier.</em>
+  <em>A lightweight overlay showing FPS, frame time and hardware load – on one or several screens, without injecting code into games.</em>
 </p>
 
 <p align="center">

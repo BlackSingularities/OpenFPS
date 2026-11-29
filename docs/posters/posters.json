@@ -11,12 +11,56 @@
       "title": "Każda klatka *pod kontrolą*",
       "lead": "Lekka nakładka FPS: czas klatki, 1% low, wykresy, CPU, GPU i pamięć — na jednym lub kilku ekranach, bez wstrzykiwania kodu do gier.",
       "shots": [
-        { "src": "../screenshots/windows/01-szczegolowy.png", "caption": "Tryb szczegółowy" },
-        { "src": "../screenshots/windows/02-prosty.png", "caption": "Tryb prosty" },
-        { "src": "../screenshots/windows/03-ustawienia.png", "caption": "Ustawienia" }
+        {
+          "src": "../screenshots/windows/01-szczegolowy.png",
+          "caption": "Tryb szczegółowy"
+        },
+        {
+          "src": "../screenshots/windows/02-prosty.png",
+          "caption": "Tryb prosty"
+        },
+        {
+          "src": "../screenshots/windows/03-ustawienia.png",
+          "caption": "Ustawienia"
+        }
       ],
-      "features": ["bezpieczna dla anty-cheatów", "1% i 0.1% low", "wiele monitorów", "6 motywów", "skróty klawiszowe", "polski i angielski"],
-      "meta": "Windows 10 i 11"
+      "features": [
+        "bezpieczna dla anty-cheatów",
+        "1% i 0.1% low",
+        "wiele monitorów",
+        "6 motywów",
+        "skróty klawiszowe",
+        "polski i angielski"
+      ],
+      "meta": "Windows 10 i 11",
+      "en": {
+        "file": "windows-en.png",
+        "title": "Every frame *under control*",
+        "lead": "A lightweight FPS overlay: frame time, 1% low, graphs, CPU, GPU and memory — on one or several screens, without injecting code into games.",
+        "features": [
+          "safe with anti-cheat",
+          "1% and 0.1% lows",
+          "multiple monitors",
+          "6 themes",
+          "keyboard shortcuts",
+          "Polish and English"
+        ],
+        "meta": "Windows 10 and 11",
+        "shots": [
+          {
+            "caption": "Detailed mode"
+          },
+          {
+            "caption": "Simple mode"
+          },
+          {
+            "caption": "Settings"
+          }
+        ]
+      }
     }
-  ]
+  ],
+  "en": {
+    "label": "FPS and system metrics overlay"
+  }
 }

@@ -1,6 +1,6 @@
 [package]
 name = "openfps"
-version = "1.0.0"
+version = "1.0.1"
 edition = "2021"
 description = "Lightweight, highly customizable FPS & system overlay for Windows"
 license = "MIT"

@@ -30,6 +30,7 @@ const TITLE_PL: &str = "OpenFPS — Ustawienia";
 const AUTHOR_LINE: &str = "Adam Rędzikowski · redzikowski.com";
 const AUTHOR_URL: &str = "https://redzikowski.com";
 const SUPPORT_URL: &str = "https://buycoffee.to/adamredzikowski";
+const PAYPAL_URL: &str = "https://paypal.me/AdamRedzikowski";
 const TITLE_EN: &str = "OpenFPS — Settings";
 
 #[derive(Clone, Copy, PartialEq, Eq)]
@@ -973,6 +974,8 @@ impl SettingsApp {
             ui.hyperlink_to(RichText::new(AUTHOR_LINE).color(pal::TEXT), AUTHOR_URL);
             ui.label(muted("·"));
             ui.hyperlink_to(t("Postaw kawę", "Buy me a coffee"), SUPPORT_URL);
+            ui.label(muted("·"));
+            ui.hyperlink_to("PayPal", PAYPAL_URL);
         });
     }
 

@@ -76,5 +76,5 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           $v = "${{ steps.ver.outputs.version }}"
-          $notes = "**OpenFPS-$v.exe** – przenośny plik programu, bez instalatora; kolejne wersje program pobiera sam.`n`nPomysł i wykonanie: Adam Rędzikowski · [redzikowski.com](https://redzikowski.com) · [Postaw kawę](https://buycoffee.to/adamredzikowski)"
+          $notes = "**OpenFPS-$v.exe** – przenośny plik programu, bez instalatora; kolejne wersje program pobiera sam.`n`nPomysł i wykonanie: Adam Rędzikowski · [redzikowski.com](https://redzikowski.com) · [Postaw kawę](https://buycoffee.to/adamredzikowski) · [PayPal](https://paypal.me/AdamRedzikowski)"
           gh release create "${{ github.ref_name }}" out/* --title "OpenFPS $v" --notes $notes
